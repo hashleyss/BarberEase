@@ -1,0 +1,41 @@
+﻿<div class="auth-wrapper">
+
+    <div class="auth-card">
+
+        <h2 class="text-center mb-4">
+            <i class="fa-solid fa-user-lock"></i>
+            Login
+        </h2>
+
+        <form method="post">
+
+            <input type="text"
+                   name="username"
+                   class="form-control mb-3"
+                   placeholder="Username" />
+
+            <input type="password"
+                   name="password"
+                   class="form-control mb-4"
+                   placeholder="Password" />
+
+            <button class="btn btn-primary w-100">
+                Login
+            </button>
+
+        </form>
+
+        <div class="text-center mt-4">
+
+            <a asp-controller="Account"
+               asp-action="Register">
+
+                Create Account
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,57 @@
+﻿@model BarberEase.Models.Appointment
+
+<div class="container py-5">
+
+    <div class="glass-card p-5">
+
+        <h1 class="mb-4">Book Appointment</h1>
+
+        <form asp-action="Create" method="post">
+
+            <div class="row">
+
+                <div class="col-md-6 mb-4">
+
+                    <label>Appointment Date</label>
+
+                    <input asp-for="AppointmentDate"
+                           type="datetime-local"
+                           class="form-control" />
+
+                </div>
+
+                <div class="col-md-6 mb-4">
+
+                    <label>Barber</label>
+
+                    <select asp-for="BarberId" class="form-control">
+
+                        <option>Select Barber</option>
+
+                    </select>
+
+                </div>
+
+                <div class="col-md-12 mb-4">
+
+                    <label>Service</label>
+
+                    <select asp-for="ServiceId" class="form-control">
+
+                        <option>Select Service</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <button class="btn btn-primary btn-lg w-100">
+                Confirm Booking
+            </button>
+
+        </form>
+
+    </div>
+
+</div>

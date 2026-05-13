@@ -1,0 +1,38 @@
+﻿@model BarberEase.Models.Customer
+
+<div class="auth-wrapper">
+
+    <div class="auth-card">
+
+        <h2 class="text-center mb-4">
+            Register
+        </h2>
+
+        <form method="post">
+
+            <input asp-for="Name"
+                   class="form-control mb-3"
+                   placeholder="Full Name" />
+
+            <input asp-for="Email"
+                   class="form-control mb-3"
+                   placeholder="Email" />
+
+            <input asp-for="Username"
+                   class="form-control mb-3"
+                   placeholder="Username" />
+
+            <input asp-for="Password"
+                   type="password"
+                   class="form-control mb-4"
+                   placeholder="Password" />
+
+            <button class="btn btn-primary w-100">
+                Register
+            </button>
+
+        </form>
+
+    </div>
+
+</div>

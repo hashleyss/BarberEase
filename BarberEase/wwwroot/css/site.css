@@ -1,0 +1,55 @@
+body {
+    background: rgba(255,255,255,0.05);
+    border-radius: 20px;
+    padding: 30px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.feature-icon,
+.service-icon,
+.dashboard-icon {
+    font-size: 50px;
+    color: #0d6efd;
+    margin-bottom: 20px;
+}
+
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-card {
+    width: 400px;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+}
+
+.form-control {
+    background: rgba(255,255,255,0.08);
+    border: none;
+    color: white;
+}
+
+    .form-control:focus {
+        background: rgba(255,255,255,0.1);
+        color: white;
+    }
+
+.footer-section {
+    padding: 40px;
+    text-align: center;
+    background: #02060d;
+    margin-top: 100px;
+}
+
+.barber-image {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+}
